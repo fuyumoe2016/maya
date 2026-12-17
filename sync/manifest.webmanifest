@@ -1,7 +1,7 @@
 {
-  "name": "Maya",
-  "short_name": "Maya",
-  "start_url": "./",
+  "name": "Maya 同期",
+  "short_name": "Maya 同期",
+  "start_url": "./?sync-preview",
   "scope": "./",
   "display": "standalone",
   "lang": "ja",

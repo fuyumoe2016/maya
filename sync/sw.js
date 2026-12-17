@@ -1,5 +1,5 @@
 /* Generated for a single Maya release. Activation is always user initiated. */
-const CONFIG={"build":"82b8632d0fb8","shell":"shell-82b8632d0fb8.html","assets":["./maya-icon-192.png?v=1.1","./maya-icon.svg","./assets/index-82b8632d0fb8.js","./assets/index-NBTaIDg4.css","./maya-wordmark.svg?v=1.1","./assets/dog-BC2bwTqY.webp","./assets/green-CSFEb9_a.webp","./assets/hat-B2rYfL-t.webp","./assets/hike-5BptIzZG.webp","./assets/ocean-CVspMu4Y.webp","./manifest.webmanifest","./maya-icon-192.png","./maya-icon-512.png","./maya-wordmark.svg"]};
+const CONFIG={"build":"c0faff4d29d6","shell":"shell-c0faff4d29d6.html","assets":["./maya-icon-192.png?v=1.1","./maya-icon.svg","./assets/index-c0faff4d29d6.js","./assets/index-NBTaIDg4.css","./maya-wordmark.svg?v=1.1","./assets/dog-BC2bwTqY.webp","./assets/green-CSFEb9_a.webp","./assets/hat-B2rYfL-t.webp","./assets/hike-5BptIzZG.webp","./assets/ocean-CVspMu4Y.webp","./manifest.webmanifest?v=c0faff4d29d6","./maya-icon-192.png","./maya-icon-512.png","./maya-wordmark.svg"]};
 const ROOT=new URL('./',self.registration.scope);
 const PREFIX='maya-offline:'+ROOT.pathname+':';
 const CACHE=PREFIX+CONFIG.build;
@@ -28,7 +28,7 @@ self.addEventListener('fetch',event=>{
  const req=event.request;if(req.method!=='GET')return;const target=new URL(req.url);if(target.origin!==ROOT.origin||!target.href.startsWith(ROOT.href))return;
  const relative=target.pathname.slice(ROOT.pathname.length);
  if(relative==='release.json'){event.respondWith(fetch(req,{cache:'no-store',credentials:'omit',redirect:'error'}));return;}
- if(req.mode==='navigate'&&(relative===''||relative==='index.html')){event.respondWith((async()=>{const cached=await (await caches.open(CACHE)).match(url('./'));return cached||fetch(url(CONFIG.shell),{credentials:'omit'});})());return;}
+ if(req.mode==='navigate'&&(relative===''||relative==='index.html'||relative==='home.html')){event.respondWith((async()=>{const cached=await (await caches.open(CACHE)).match(url('./'));return cached||fetch(url(CONFIG.shell),{credentials:'omit'});})());return;}
  const allowed=CONFIG.assets.some(p=>new URL(p,ROOT).pathname===target.pathname);if(!allowed)return;
  event.respondWith((async()=>{const cache=await caches.open(CACHE);const cached=await cache.match(req,{ignoreSearch:true});if(cached)return cached;return fetch(req,{credentials:'omit'});})());
 });
