@@ -1,5 +1,5 @@
 /* Generated for a single Maya release. Activation is always user initiated. */
-const CONFIG={"build":"f1cd3751c8f8","shell":"shell-f1cd3751c8f8.html","assets":["./maya-icon-192.png?v=1.1","./maya-icon.svg","./assets/index-f1cd3751c8f8.js","./assets/index-NBTaIDg4.css","./maya-wordmark.svg?v=1.1","./assets/dog-BC2bwTqY.webp","./assets/green-CSFEb9_a.webp","./assets/hat-B2rYfL-t.webp","./assets/hike-5BptIzZG.webp","./assets/ocean-CVspMu4Y.webp","./manifest.webmanifest?v=f1cd3751c8f8","./maya-icon-192.png","./maya-icon-512.png","./maya-wordmark.svg"]};
+const CONFIG={"build":"3a2e4ff39339","shell":"shell-3a2e4ff39339.html","assets":["./maya-icon-192.png?v=1.1","./maya-icon.svg","./assets/index-3a2e4ff39339.js","./assets/index-NBTaIDg4.css","./maya-wordmark.svg?v=1.1","./assets/dog-BC2bwTqY.webp","./assets/green-CSFEb9_a.webp","./assets/hat-B2rYfL-t.webp","./assets/hike-5BptIzZG.webp","./assets/ocean-CVspMu4Y.webp","./manifest.webmanifest?v=3a2e4ff39339","./maya-icon-192.png","./maya-icon-512.png","./maya-wordmark.svg"]};
 const ROOT=new URL('./',self.registration.scope);
 const PREFIX='maya-offline:'+ROOT.pathname+':';
 const CACHE=PREFIX+CONFIG.build;
